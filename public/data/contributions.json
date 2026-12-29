@@ -345,6 +345,7 @@
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
   "generated": "2026-01-13T04:02:48.984Z",
 =======
   "generated": "2026-01-14T04:09:01.340Z",
@@ -4781,10 +4782,24 @@
     "open": 17,
     "merged": 95,
 >>>>>>> Stashed changes
+=======
+  "generated": "2026-12-29T10:29:41.134Z",
+  "username": "VAIBHAVSING",
+  "total": 112,
+  "apiCallsUsed": 140,
+  "rateLimit": {
+    "remaining": 0,
+    "reset": "2026-12-29T10:29:22.807Z"
+  },
+  "breakdown": {
+    "open": 17,
+    "merged": 95,
+>>>>>>> Stashed changes
     "closed": 0
   },
   "contributions": [
     {
+<<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
@@ -5735,12 +5750,19 @@
       "url": "https://github.com/VAIBHAVSING/Domjet/pull/4",
       "state": "open",
 >>>>>>> Stashed changes
+=======
+      "repo": "VAIBHAVSING/Domjet",
+      "title": "Remove obsolete project assets",
+      "url": "https://github.com/VAIBHAVSING/Domjet/pull/4",
+      "state": "open",
+>>>>>>> Stashed changes
       "created": "2026-09-15T12:14:44Z",
       "number": 4,
       "comments": 1,
       "labels": [],
       "additions": 0,
       "deletions": 589,
+<<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
@@ -26728,6 +26750,97 @@
       "language": "Svelte",
       "ownerAvatar": "https://avatars.githubusercontent.com/u/163517361?v=4"
 =======
+=======
+      "language": "Rust",
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/154789507?v=4"
+    },
+    {
+      "repo": "VAIBHAVSING/Domjet",
+      "title": "Document the Domjet SDK and landing site",
+      "url": "https://github.com/VAIBHAVSING/Domjet/pull/3",
+      "state": "open",
+      "created": "2026-09-15T12:14:41Z",
+      "number": 3,
+      "comments": 1,
+      "labels": [],
+      "additions": 11333,
+      "deletions": 1837,
+      "language": "Rust",
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/154789507?v=4"
+    },
+    {
+      "repo": "VAIBHAVSING/Domjet",
+      "title": "Add the Domjet Node SDK and CI",
+      "url": "https://github.com/VAIBHAVSING/Domjet/pull/2",
+      "state": "merged",
+      "created": "2026-09-15T12:14:39Z",
+      "number": 2,
+      "comments": 3,
+      "labels": [],
+      "additions": 28365,
+      "deletions": 0,
+      "language": "Rust",
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/154789507?v=4"
+    },
+    {
+      "repo": "VAIBHAVSING/Domjet",
+      "title": "Migrate the portable browser engine",
+      "url": "https://github.com/VAIBHAVSING/Domjet/pull/1",
+      "state": "merged",
+      "created": "2026-08-09T17:14:39Z",
+      "number": 1,
+      "comments": 7,
+      "labels": []
+    },
+    {
+      "repo": "rivet-dev/agentos",
+      "title": "feat(sandbox): keep mount endpoints stable",
+      "url": "https://github.com/rivet-dev/agentos/pull/1886",
+      "state": "open",
+      "created": "2026-08-04T07:31:42Z",
+      "number": 1886,
+      "comments": 0,
+      "labels": []
+    },
+    {
+      "repo": "VAIBHAVSING/openghost",
+      "title": "Prepare OpenGhost public repo hygiene",
+      "url": "https://github.com/VAIBHAVSING/openghost/pull/3",
+      "state": "merged",
+      "created": "2026-05-31T11:26:55Z",
+      "number": 3,
+      "comments": 0,
+      "labels": []
+    },
+    {
+      "repo": "VAIBHAVSING/openghost",
+      "title": "Add OpenGhost pentest script templates",
+      "url": "https://github.com/VAIBHAVSING/openghost/pull/2",
+      "state": "merged",
+      "created": "2026-05-25T09:29:45Z",
+      "number": 2,
+      "comments": 0,
+      "labels": []
+    },
+    {
+      "repo": "VAIBHAVSING/openghost",
+      "title": "Add structured OpenGhost engagement store",
+      "url": "https://github.com/VAIBHAVSING/openghost/pull/1",
+      "state": "merged",
+      "created": "2026-05-22T07:47:24Z",
+      "number": 1,
+      "comments": 0,
+      "labels": []
+    },
+    {
+      "repo": "VAIBHAVSING/coasts",
+      "title": "feat: implement workspace sync with Mutagen (Phase 2)",
+      "url": "https://github.com/VAIBHAVSING/coasts/pull/3",
+      "state": "merged",
+      "created": "2026-03-29T10:29:52Z",
+      "number": 3,
+      "comments": 1,
+>>>>>>> Stashed changes
       "labels": []
     },
     {
@@ -26871,6 +26984,29 @@
       "labels": []
     },
     {
+<<<<<<< Updated upstream
+=======
+      "repo": "VAIBHAVSING/xcode-copilot-server",
+      "title": "Add GitHub Actions workflows for npm package publishing",
+      "url": "https://github.com/VAIBHAVSING/xcode-copilot-server/pull/2",
+      "state": "open",
+      "created": "2026-02-16T16:27:06Z",
+      "number": 2,
+      "comments": 0,
+      "labels": []
+    },
+    {
+      "repo": "VAIBHAVSING/xcode-copilot-server",
+      "title": "Generalize proxy client acceptance and publish under short npm name (`copilot-proxy`)",
+      "url": "https://github.com/VAIBHAVSING/xcode-copilot-server/pull/1",
+      "state": "merged",
+      "created": "2026-02-16T13:45:50Z",
+      "number": 1,
+      "comments": 0,
+      "labels": []
+    },
+    {
+>>>>>>> Stashed changes
       "repo": "accretional/statue",
       "title": "feat: add claude-theme",
       "url": "https://github.com/accretional/statue/pull/115",
@@ -26879,6 +27015,7 @@
       "number": 115,
       "comments": 2,
       "labels": []
+<<<<<<< Updated upstream
 =======
 >>>>>>> Stashed changes
 =======
@@ -27267,6 +27404,8 @@
 =======
 >>>>>>> Stashed changes
 =======
+=======
+>>>>>>> Stashed changes
 =======
 >>>>>>> Stashed changes
     },
@@ -27278,6 +27417,7 @@
       "created": "2025-12-30T12:15:04Z",
       "number": 1,
       "comments": 1,
+<<<<<<< Updated upstream
       "labels": [],
       "additions": 82,
       "deletions": 62,
@@ -27544,6 +27684,9 @@
 =======
 >>>>>>> Stashed changes
 =======
+>>>>>>> Stashed changes
+=======
+      "labels": []
 >>>>>>> Stashed changes
     },
     {
@@ -28339,6 +28482,7 @@
       "created": "2025-12-30T07:56:57Z",
       "number": 106,
       "comments": 4,
+<<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
@@ -31339,6 +31483,9 @@
 >>>>>>> Stashed changes
 =======
 >>>>>>> Stashed changes
+=======
+      "labels": []
+>>>>>>> Stashed changes
     },
     {
       "repo": "accretional/statue",
@@ -31347,6 +31494,7 @@
       "state": "open",
       "created": "2025-12-21T19:18:55Z",
       "number": 94,
+<<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
@@ -33352,6 +33500,10 @@
 >>>>>>> Stashed changes
 =======
 >>>>>>> Stashed changes
+=======
+      "comments": 8,
+      "labels": []
+>>>>>>> Stashed changes
     },
     {
       "repo": "accretional/statue",
@@ -33361,6 +33513,7 @@
       "created": "2025-12-21T16:08:33Z",
       "number": 93,
       "comments": 7,
+<<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
@@ -34059,6 +34212,9 @@
 >>>>>>> Stashed changes
 =======
 >>>>>>> Stashed changes
+=======
+      "labels": []
+>>>>>>> Stashed changes
     },
     {
       "repo": "VAIBHAVSING/Dev8.dev",
@@ -34068,6 +34224,7 @@
       "created": "2025-12-12T12:37:21Z",
       "number": 78,
       "comments": 1,
+<<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
@@ -34961,6 +35118,9 @@
 >>>>>>> Stashed changes
 =======
 >>>>>>> Stashed changes
+=======
+      "labels": []
+>>>>>>> Stashed changes
     },
     {
       "repo": "VAIBHAVSING/Dev8.dev",
@@ -34970,6 +35130,7 @@
       "created": "2025-11-19T19:10:52Z",
       "number": 76,
       "comments": 1,
+<<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
@@ -35883,6 +36044,9 @@
 =======
 >>>>>>> Stashed changes
 =======
+>>>>>>> Stashed changes
+=======
+      "labels": []
 >>>>>>> Stashed changes
     },
     {
@@ -39849,6 +40013,16 @@
 >>>>>>> Stashed changes
 =======
 >>>>>>> Stashed changes
+    },
+    {
+      "repo": "VAIBHAVSING/LP-II-Practical",
+      "title": "Optimize application for Render deployment with production-grade features",
+      "url": "https://github.com/VAIBHAVSING/LP-II-Practical/pull/1",
+      "state": "open",
+      "created": "2025-11-04T08:55:38Z",
+      "number": 1,
+      "comments": 1,
+      "labels": []
     },
     {
       "repo": "VAIBHAVSING/Dev8.dev",
@@ -50231,6 +50405,16 @@
     },
     {
       "repo": "VAIBHAVSING/Dev8.dev",
+      "title": "Migrate Docker CD production workflow from Azure Container Registry to Docker Hub",
+      "url": "https://github.com/VAIBHAVSING/Dev8.dev/pull/55",
+      "state": "merged",
+      "created": "2025-10-25T12:44:48Z",
+      "number": 55,
+      "comments": 3,
+      "labels": []
+    },
+    {
+      "repo": "VAIBHAVSING/Dev8.dev",
       "title": "feat: implement 4-layer Docker architecture with VS Code Server and AI CLI tools",
       "url": "https://github.com/VAIBHAVSING/Dev8.dev/pull/53",
       "state": "merged",
@@ -52063,6 +52247,7 @@
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "repo": "humanlayer/humanlayer",
       "title": "feat: Add open in editor button with configurable editor preference",
       "url": "https://github.com/humanlayer/humanlayer/pull/730",
@@ -52193,6 +52378,8 @@
 >>>>>>> Stashed changes
     },
     {
+=======
+>>>>>>> Stashed changes
 =======
 >>>>>>> Stashed changes
 =======
@@ -53523,6 +53710,7 @@
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "labels": []
 =======
       "labels": [],
@@ -53609,6 +53797,9 @@
       "deletions": 457,
       "language": "TypeScript",
       "ownerAvatar": "https://avatars.githubusercontent.com/u/154789507?v=4"
+>>>>>>> Stashed changes
+=======
+      "labels": []
 >>>>>>> Stashed changes
 =======
       "labels": []
@@ -54277,11 +54468,15 @@
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "labels": []
 =======
       "labels": [],
       "language": "TypeScript",
       "ownerAvatar": "https://avatars.githubusercontent.com/u/154789507?v=4"
+>>>>>>> Stashed changes
+=======
+      "labels": []
 >>>>>>> Stashed changes
 =======
       "labels": []
@@ -54992,6 +55187,7 @@
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "labels": []
 =======
       "labels": [],
@@ -55951,6 +56147,9 @@
       "labels": []
 >>>>>>> Stashed changes
 =======
+>>>>>>> Stashed changes
+=======
+      "labels": []
 >>>>>>> Stashed changes
 =======
       "labels": []
@@ -56261,6 +56460,7 @@
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "labels": []
 =======
       "labels": [],
@@ -57188,6 +57388,9 @@
       "labels": []
 >>>>>>> Stashed changes
 =======
+>>>>>>> Stashed changes
+=======
+      "labels": []
 >>>>>>> Stashed changes
 =======
       "labels": []
@@ -57625,6 +57828,7 @@
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "labels": []
 =======
 =======
@@ -58828,6 +59032,9 @@
       "labels": []
 >>>>>>> Stashed changes
 =======
+>>>>>>> Stashed changes
+=======
+      "labels": []
 >>>>>>> Stashed changes
 =======
       "labels": []
@@ -59265,6 +59472,7 @@
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "labels": []
 =======
 =======
@@ -60450,6 +60658,9 @@
       "labels": []
 >>>>>>> Stashed changes
 =======
+>>>>>>> Stashed changes
+=======
+      "labels": []
 >>>>>>> Stashed changes
 =======
       "labels": []
@@ -60887,6 +61098,7 @@
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "labels": []
 =======
 =======
@@ -62066,6 +62278,9 @@
       "labels": []
 >>>>>>> Stashed changes
 =======
+>>>>>>> Stashed changes
+=======
+      "labels": []
 >>>>>>> Stashed changes
 =======
       "labels": []
@@ -62503,6 +62718,7 @@
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "labels": []
 =======
 =======
@@ -63680,6 +63896,9 @@
       "labels": []
 >>>>>>> Stashed changes
 =======
+>>>>>>> Stashed changes
+=======
+      "labels": []
 >>>>>>> Stashed changes
 =======
       "labels": []
@@ -63991,11 +64210,15 @@
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "labels": []
 =======
       "labels": [],
       "language": "TypeScript",
       "ownerAvatar": "https://avatars.githubusercontent.com/u/155387533?v=4"
+>>>>>>> Stashed changes
+=======
+      "labels": []
 >>>>>>> Stashed changes
 =======
       "labels": []
@@ -64883,11 +65106,15 @@
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "labels": []
 =======
       "labels": [],
       "language": "TypeScript",
       "ownerAvatar": "https://avatars.githubusercontent.com/u/155387533?v=4"
+>>>>>>> Stashed changes
+=======
+      "labels": []
 >>>>>>> Stashed changes
 =======
       "labels": []
@@ -65775,11 +66002,15 @@
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "labels": []
 =======
       "labels": [],
       "language": "TypeScript",
       "ownerAvatar": "https://avatars.githubusercontent.com/u/155387533?v=4"
+>>>>>>> Stashed changes
+=======
+      "labels": []
 >>>>>>> Stashed changes
 =======
       "labels": []
@@ -66667,11 +66898,15 @@
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "labels": []
 =======
       "labels": [],
       "language": "TypeScript",
       "ownerAvatar": "https://avatars.githubusercontent.com/u/217505287?v=4"
+>>>>>>> Stashed changes
+=======
+      "labels": []
 >>>>>>> Stashed changes
 =======
       "labels": []
@@ -67685,6 +67920,7 @@
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "labels": []
 =======
 =======
@@ -68804,6 +69040,9 @@
       "labels": []
 >>>>>>> Stashed changes
 =======
+>>>>>>> Stashed changes
+=======
+      "labels": []
 >>>>>>> Stashed changes
 =======
       "labels": []
@@ -69071,6 +69310,7 @@
       "ownerAvatar": "https://avatars.githubusercontent.com/u/155387533?v=4"
     },
     {
+<<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
@@ -69766,6 +70006,8 @@
 >>>>>>> Stashed changes
     },
     {
+=======
+>>>>>>> Stashed changes
 =======
 >>>>>>> Stashed changes
 =======
@@ -72680,7 +72922,11 @@
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
       "repo": "ohcnetwork/leaderboard-data.old",
+=======
+      "repo": "Coronasafe/leaderboard-data.old",
+>>>>>>> Stashed changes
 =======
       "repo": "Coronasafe/leaderboard-data.old",
 >>>>>>> Stashed changes
